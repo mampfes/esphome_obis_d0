@@ -39,7 +39,7 @@ namespace esphome
             if (begin != 0 || matchlen != targetlen)
             {
                 ESP_LOGW(TAG,
-                         "regex '%s' does not match entire value ('%s' -> '%s') matched %d to %d of length %d: %s",
+                         "regex '%s' does not match entire value ('%s' -> '%s') matched %d to %d of length %d",
                          value_regex_.c_str(),
                          obis_code_.c_str(),
                          value.c_str(),
